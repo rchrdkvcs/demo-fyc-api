@@ -5,7 +5,9 @@ suit la branche `main` de ce dépôt, applique le dossier `deploy/k8s` dans le
 namespace `demo-fyc`, puis corrige tout écart (`prune` + `selfHeal`).
 
 Le dépôt doit être public. Pour modifier ce qui est déployé (cas pratique),
-utiliser un fork et remplacer `repoURL` par son URL.
+utiliser un fork et remplacer `repoURL` par son URL. Sur le fork, ramener
+d'abord `main` au tag `4.2` (`git push --force origin 4.2:main`) : la branche
+`main` d'origine contient déjà le corrigé du cas pratique.
 
 ## 1. Installer Argo CD sur k3d
 
